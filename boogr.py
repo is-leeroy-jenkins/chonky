@@ -49,11 +49,7 @@ from datetime import datetime
 from pathlib import Path
 from sys import exc_info
 from typing import Any, List
-
-if __package__:
-	from . import config as cfg
-else:
-	import config as cfg
+import config as cfg
 
 HEADLESS = ("STREAMLIT_SERVER_RUNNING" in os.environ
             or "streamlit" in os.environ.get( "PYTHONPATH", "" ).lower( ))

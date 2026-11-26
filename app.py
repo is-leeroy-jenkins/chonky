@@ -83,11 +83,10 @@ from langchain_community.embeddings.sentence_transformer import (SentenceTransfo
 from langchain_community.vectorstores import SQLiteVec
 from processors import Processor, TextParser, NltkParser, WordParser, PdfParser
 from loaders import (TextLoader, CsvLoader, PdfLoader, ExcelLoader, WordLoader, MarkdownLoader,
-                     HtmlLoader, JsonLoader, PowerPointLoader, WikiLoader, GithubLoader, WebLoader,
-                     ArXivLoader, XmlLoader, OutlookLoader, WebCrawler, EmailLoader,
-                     JupyterNotebookLoader, PubMedSearchLoader, OpenCityLoader,
-                     GoogleCloudFileLoader, AwsFileLoader, GoogleBucketLoader, AwsBucketLoader,
-                     OneDriveDocLoader, SpfxLoader, )
+	HtmlLoader, JsonLoader, PowerPointLoader, WikiLoader, GithubLoader, WebLoader, ArXivLoader,
+	XmlLoader, OutlookLoader, WebCrawler, EmailLoader, JupyterNotebookLoader, PubMedSearchLoader,
+	OpenCityLoader, GoogleCloudFileLoader, AwsFileLoader, GoogleBucketLoader, AwsBucketLoader,
+	OneDriveDocLoader, SpfxLoader, )
 
 from embedders import GPT, Grok, Gemini
 
@@ -275,21 +274,12 @@ def sync_document_identity( ) -> None:
 	Returns:
 		None: This function updates Streamlit session state.
 	"""
-	loader_upload_keys = {
-		'TextLoader': 'txt_upload',
-		'CsvLoader': 'csv_upload',
-		'XmlLoader': 'xml_file_uploader',
-		'WordLoader': 'word_upload',
-		'PdfLoader': 'pdf_upload',
-		'PowerPointLoader': 'pptx_upload',
-		'JupyterNotebookLoader': 'ipynb_upload',
-		'ExcelLoader': 'excel_upload',
-		'MarkdownLoader': 'md_upload',
-		'HtmlLoader': 'html_upload',
-		'JsonLoader': 'json_upload',
-		'OutlookLoader': 'outlook_upload',
-		'EmailLoader': 'email_upload',
-	}
+	loader_upload_keys = { 'TextLoader': 'txt_upload', 'CsvLoader': 'csv_upload',
+		'XmlLoader': 'xml_file_uploader', 'WordLoader': 'word_upload', 'PdfLoader': 'pdf_upload',
+		'PowerPointLoader': 'pptx_upload', 'JupyterNotebookLoader': 'ipynb_upload',
+		'ExcelLoader': 'excel_upload', 'MarkdownLoader': 'md_upload', 'HtmlLoader': 'html_upload',
+		'JsonLoader': 'json_upload', 'OutlookLoader': 'outlook_upload',
+		'EmailLoader': 'email_upload', }
 
 	active_loader = st.session_state.get( 'active_loader' )
 	upload_key = loader_upload_keys.get( active_loader )

@@ -55,17 +55,11 @@ from openai import OpenAI
 from google import genai
 from google.genai import types
 from google.genai.types import (EmbedContentConfig, HttpOptions)
-if __package__:
-	from . import config as cfg
-else:
-	import config as cfg
+import config as cfg
 from typing import List, Optional, Any, Union, Dict
 import tiktoken
 import os
-if __package__:
-	from .boogr import Error, Logger
-else:
-	from boogr import Error, Logger
+from boogr import Error, Logger
 import requests
 
 def throw_if( name: str, value: object ):
@@ -106,7 +100,6 @@ class GPT( ):
 		encoding_format: Output encoding format requested from the provider.
 		dimensions: Optional vector dimensionality value retained for provider compatibility.
 	"""
-	
 	web_options: Optional[ List[ str ] ]
 	input: Optional[ List[ str ] ]
 	client: Optional[ OpenAI ]
@@ -164,8 +157,8 @@ class GPT( ):
 		return [ 'float',
 		         'base64' ]
 	
-	def create( self, text: str, model: str = 'text-embedding-3-small', format: str = 'float' ) -> \
-			List[ float ]:
+	def create( self, text: str, model: str='text-embedding-3-small',
+		format: str='float' ) -> List[ float ]:
 		"""Create a single OpenAI embedding vector.
 
 		Purpose:
@@ -201,8 +194,8 @@ class GPT( ):
 			Logger( ).write( exception )
 			raise exception
 	
-	def embed( self, texts: List[ str ], model: str = 'text-embedding-3-small' ) -> List[
-		List[ float ] ]:
+	def embed( self, texts: List[ str ],
+		model: str='text-embedding-3-small' ) -> List[ List[ float ] ]:
 		"""Create batch OpenAI embedding vectors.
 
 		Purpose:
@@ -365,7 +358,7 @@ class Gemini( ):
 	file_path: Optional[ str ]
 	response_modalities: Optional[ str ]
 	
-	def __init__( self, version: str = 'v1alpha', use_ai: bool = False, dimensions: int = 768 ):
+	def __init__( self, version: str='v1alpha', use_ai: bool=False, dimensions: int=768 ):
 		"""Initialize the Gemini embedding wrapper.
 
 		Purpose:
@@ -428,8 +421,8 @@ class Gemini( ):
 		"""
 		return [ 'RETRIEVAL_QUERY', 'RETRIEVAL_DOCUMENT', 'SEMANTIC_SIMILARITY' ]
 	
-	def generate( self, text: str, model: str = 'gemini-embedding-001', dimensions: int = 768 ) -> \
-			Optional[ List[ float ] ]:
+	def generate( self, text: str, model: str='gemini-embedding-001',
+		dimensions: int=768 ) -> Optional[ List[ float ] ]:
 		"""Create a single Gemini embedding vector.
 
 		Purpose:
@@ -466,8 +459,8 @@ class Gemini( ):
 			Logger( ).write( exception )
 			raise exception
 	
-	def embed( self, texts: List[ str ], task: str = 'RETRIEVAL_DOCUMENT',
-			model: str = 'gemini-embedding-001', dimensions: int = 768 ) -> List[ List[ float ] ]:
+	def embed( self, texts: List[ str ], task: str='RETRIEVAL_DOCUMENT',
+			model: str='gemini-embedding-001', dimensions: int=768 ) -> List[ List[ float ] ]:
 		"""Create batch Gemini embedding vectors.
 
 		Purpose:
@@ -569,7 +562,7 @@ class Grok( ):
 	embedding: Optional[ float ]
 	endpoint: Optional[ str ]
 	
-	def __init__( self, model: str = 'text-embedding-3-small' ):
+	def __init__( self, model: str='text-embedding-3-small' ):
 		"""Initialize the Grok-compatible embedding wrapper.
 
 		Purpose:
@@ -623,8 +616,8 @@ class Grok( ):
 		"""
 		return [ 'float', 'base64' ]
 	
-	def create( self, text: str, model: str = 'text-embedding-3-small', format: str = 'float' ) -> \
-			List[ float ] | None:
+	def create( self, text: str, model: str='text-embedding-3-small',
+		format: str='float' ) -> List[ float ] | None:
 		"""Create a single Grok-compatible embedding vector.
 
 		Purpose:
@@ -669,8 +662,8 @@ class Grok( ):
 			Logger( ).write( exception )
 			raise exception
 	
-	def embed( self, texts: List[ str ], model: str = 'text-embedding-3-small' ) -> List[
-		List[ float ] ]:
+	def embed( self, texts: List[ str ],
+		model: str='text-embedding-3-small' ) -> List[ List[ float ] ]:
 		"""Create batch Grok-compatible embedding vectors.
 
 		Purpose:

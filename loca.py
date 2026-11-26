@@ -52,10 +52,7 @@
 import os
 from typing import List, Optional, Any
 from llama_cpp import Llama
-if __package__:
-	from .boogr import Error, Logger
-else:
-	from boogr import Error, Logger
+from boogr import Error, Logger
 
 def throw_if( name: str, value: object ):
 	"""Validate a required runtime value.

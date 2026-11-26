@@ -51,42 +51,18 @@
 import arxiv
 import docx2txt
 
-if __package__:
-	from .boogr import Error, Logger
-else:
-	from boogr import Error, Logger
-if __package__:
-	from . import config as cfg
-else:
-	import config as cfg
+from boogr import Error, Logger
+import config as cfg
 import glob
 from langchain_text_splitters import Language, RecursiveCharacterTextSplitter, CharacterTextSplitter
 from langchain_community.document_loaders import UnstructuredHTMLLoader
 from langchain_community.document_loaders import UnstructuredMarkdownLoader
 from langchain_core.documents import Document
-from langchain_community.document_loaders import (
-	CSVLoader,
-	Docx2txtLoader,
-	PyPDFLoader,
-	JSONLoader,
-	GithubFileLoader,
-	UnstructuredExcelLoader,
-	RecursiveUrlLoader,
-	WebBaseLoader,
-	ArxivLoader,
-	WikipediaLoader,
-	UnstructuredEmailLoader,
-	SharePointLoader,
-	GoogleDriveLoader,
-	UnstructuredPowerPointLoader,
-	OutlookMessageLoader,
-	OneDriveLoader,
-	UnstructuredXMLLoader,
-	PubMedLoader,
-	OpenCityDataLoader,
-	NotebookLoader,
-	S3FileLoader,
-)
+from langchain_community.document_loaders import (CSVLoader, Docx2txtLoader, PyPDFLoader,
+	JSONLoader, GithubFileLoader, UnstructuredExcelLoader, RecursiveUrlLoader, WebBaseLoader,
+	ArxivLoader, WikipediaLoader, UnstructuredEmailLoader, SharePointLoader, GoogleDriveLoader,
+	UnstructuredPowerPointLoader, OutlookMessageLoader, OneDriveLoader, UnstructuredXMLLoader,
+	PubMedLoader, OpenCityDataLoader, NotebookLoader, S3FileLoader, )
 
 from langchain_google_community import (GCSFileLoader, SpeechToTextLoader)
 from langchain_community.document_loaders import S3DirectoryLoader

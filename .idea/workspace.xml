@@ -5,8 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4caaaf0f-a86b-4586-8159-753de1ab8fff" name="Changes" comment="update">
-      <change afterPath="$PROJECT_DIR$/palantir/meta.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/chonky.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/chonky.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/boogr.py" beforeDir="false" afterPath="$PROJECT_DIR$/boogr.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/embedders.py" beforeDir="false" afterPath="$PROJECT_DIR$/embedders.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/enums.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/loaders.py" beforeDir="false" afterPath="$PROJECT_DIR$/loaders.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/loca.py" beforeDir="false" afterPath="$PROJECT_DIR$/loca.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/processors.py" beforeDir="false" afterPath="$PROJECT_DIR$/processors.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,6 +44,7 @@
         <option name="unlockedFilePaths">
           <set>
             <option value="$PROJECT_DIR$/app.py" />
+            <option value="$PROJECT_DIR$/app.py" />
           </set>
         </option>
       </LargeFiles>
@@ -47,6 +56,65 @@
     &quot;accountId&quot;: &quot;78145f30-18cb-443d-a346-237522922b0e&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.000000000011177" />
+      <entry key="S10" value="1.0000099711069874" />
+      <entry key="S30" value="1.0930103112704384" />
+      <entry key="S60" value="1.9149107600045543" />
+      <entry key="M2" value="3.8810141137506453" />
+      <entry key="M5" value="7.034687109974925" />
+      <entry key="M10" value="9.777912945257217" />
+      <entry key="M15" value="11.663898269423553" />
+      <entry key="M30" value="14.895958399134845" />
+      <entry key="H1" value="17.435447228329256" />
+      <entry key="H2" value="19.062369836692266" />
+      <entry key="H4" value="19.98825126358765" />
+      <entry key="D1" value="20.8250261738449" />
+      <entry key="W1" value="20.974842935289498" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.2464073500571003E-240" />
+      <entry key="S5" value="1.7832353350442945E-96" />
+      <entry key="S10" value="1.3353783490248352E-48" />
+      <entry key="S30" value="1.1012048366095635E-16" />
+      <entry key="S60" value="1.0493830742915401E-8" />
+      <entry key="M2" value="1.0243940034437627E-4" />
+      <entry key="M5" value="0.025362193462562337" />
+      <entry key="M10" value="0.15925512067924952" />
+      <entry key="M15" value="0.293807089046356" />
+      <entry key="M30" value="0.5420397485852453" />
+      <entry key="H1" value="0.7362334878183995" />
+      <entry key="H2" value="0.858040493111135" />
+      <entry key="H4" value="0.926304751748114" />
+      <entry key="D1" value="0.9873223812370268" />
+      <entry key="W1" value="0.9981789935497671" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.6463612699567977E-10" />
+      <entry key="MS500" value="0.01104854345603981" />
+      <entry key="S2" value="0.32420988866275247" />
+      <entry key="S5" value="0.6372803136707872" />
+      <entry key="S10" value="0.7983083485794333" />
+      <entry key="S30" value="1.0206427246791259" />
+      <entry key="S60" value="1.8779303329982906" />
+      <entry key="M2" value="3.862272554893093" />
+      <entry key="M5" value="7.05161095531426" />
+      <entry key="M10" value="9.931172304903747" />
+      <entry key="M15" value="11.95252890289719" />
+      <entry key="M30" value="15.434299419484594" />
+      <entry key="H1" value="18.16938577219137" />
+      <entry key="H2" value="19.919120679901354" />
+      <entry key="H4" value="20.91387095255324" />
+      <entry key="D1" value="21.812228344117454" />
+      <entry key="W1" value="21.973004601925528" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;d2c3b1d6&quot;
 }</component>
@@ -61,31 +129,32 @@
     <option name="showLibraryContents" value="true" />
     <option name="showMembers" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;SHELLCHECK.PATH&quot;: &quot;C:\\Users\\terry\\AppData\\Roaming\\JetBrains\\PyCharm2025.2\\plugins\\Shell Script\\shellcheck.exe&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/terry/source/repos/Chonky/docs/img&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "SHELLCHECK.PATH": "C:\\Users\\terry\\AppData\\Roaming\\JetBrains\\PyCharm2025.2\\plugins\\Shell Script\\shellcheck.exe",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/terry/source/repos/chonky/palantir",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.sourceCode.Python",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\terry\source\repos\chonky\palantir" />
       <recent name="C:\Users\terry\source\repos\Chonky\docs\img" />
       <recent name="C:\Users\terry\source\repos\Chonky" />
       <recent name="C:\Users\terry\source\repos\Chonky\resources\images" />
@@ -94,8 +163,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.10968.92" />
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>
@@ -159,15 +228,8 @@
       <workItem from="1791334129591" duration="196000" />
       <workItem from="1791498004644" duration="2856000" />
       <workItem from="1791667287761" duration="1392000" />
-      <workItem from="1791849294104" duration="1831000" />
-    </task>
-    <task id="LOCAL-00027" summary="update">
-      <option name="closed" value="true" />
-      <created>1779651585341</created>
-      <option name="number" value="00027" />
-      <option name="presentableId" value="LOCAL-00027" />
-      <option name="project" value="LOCAL" />
-      <updated>1779651585341</updated>
+      <workItem from="1791849294104" duration="2068000" />
+      <workItem from="1795726501493" duration="4122000" />
     </task>
     <task id="LOCAL-00028" summary="update">
       <option name="closed" value="true" />
@@ -553,7 +615,15 @@
       <option name="project" value="LOCAL" />
       <updated>1791501663026</updated>
     </task>
-    <option name="localTasksCounter" value="76" />
+    <task id="LOCAL-00076" summary="update">
+      <option name="closed" value="true" />
+      <created>1791852070717</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1791852070718</updated>
+    </task>
+    <option name="localTasksCounter" value="77" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

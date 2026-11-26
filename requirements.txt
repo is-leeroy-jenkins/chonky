@@ -16,7 +16,7 @@ groq>=0.9
 google-genai>=1.0
 tiktoken>=0.7
 torchvision==0.26.0
-
+llama-cpp-python
 langchain>=0.3
 langchain-core>=0.3
 langchain-community>=0.3
@@ -49,7 +49,6 @@ rapidocr-onnxruntime>=1.3
 streamlit
 streamlit-extras
 streamlit-pdf
-
 
 mkdocs
 mkdocs-material
